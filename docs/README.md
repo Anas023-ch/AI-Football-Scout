@@ -1,5 +1,5 @@
 # Documents de soutenance
 
-À ajouter : rapport académique et présentation PowerPoint/PDF de soutenance.
+Le pack local `AI_Football_Scout_GitHub_Ajouts.zip` a été préparé avec le rapport Word, la présentation finale PPTX/PDF, le discours oral PDF et la charte. Les fichiers binaires doivent encore être importés ici. Le manifeste [data/MANIFEST_DEMO.json](../data/MANIFEST_DEMO.json) consigne leurs empreintes SHA-256 et tailles.
 
-Important : harmoniser les chiffres et identifier le jeu de données avant la remise. L'exécution archivée du notebook a utilisé des matchs simulés, avec 10/20 prédictions correctes. La présentation fusionnée utilise une autre exécution (5/20). Les deux ensembles ne doivent pas être confondus.
+Attention : la présentation fusionnée utilise une exécution (5/20 matchs corrects) différente du jeu de démonstration simulé (10/20). Ne pas mélanger les résultats. La provenance du jeu de soutenance reste à confirmer.

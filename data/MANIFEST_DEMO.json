@@ -1,0 +1,57 @@
+{
+  "provenance": "User-supplied DEMO_Inputs ZIP; match outcomes simulated; original JSON/CSV preserved. Added explicit simulation marker to nested ZIP. Documents describe a separate defense run; provenance of that run not confirmed.",
+  "files": {
+    "data/processed/players_clean.csv": {
+      "sha256": "f324ce8a96bca849537b95a11cd74b15ce48147b38adbefdfc0454b27787b2f6",
+      "bytes": 1780459
+    },
+    "data/processed/matches_clean.csv": {
+      "sha256": "5db9102c65c0d2834167fdb27721db10c5c360e8135a45fbb79153e038beb241",
+      "bytes": 73619
+    },
+    "tests/lab8_test_cases.json": {
+      "sha256": "be50a45418fd304a36b5fc4a1a4eba66d3559c325767e21024c288324f5883ff",
+      "bytes": 93184
+    },
+    "tests/lab8_test_cases.sha256": {
+      "sha256": "8a90acde4df6c0f9d0f767535b058c4e04aa17516c556ca89e05cd02e80f52a1",
+      "bytes": 64
+    },
+    "tests/extended_test_cases.json": {
+      "sha256": "a389f6bb4dcb3f4e57605397273a238516fb5ed862c3a0a47ad7751354f43ebc",
+      "bytes": 182009
+    },
+    "tests/extended_test_cases.sha256": {
+      "sha256": "a34cce1364d04dcbefc7a1eef75df716dbb743a87e5058baa4a9ccfa1dd40678",
+      "bytes": 64
+    },
+    "docs/Rapport_Soutenance.docx": {
+      "sha256": "435211139d01ac0db635bb76672f769f151affab5fdfa3aebf5cd11b9870691c",
+      "bytes": 44429
+    },
+    "docs/Presentation_Finale.pptx": {
+      "sha256": "23d10d6b5e5c64ffef63a65414ddc71b9cdaf58de09af212dad9c4e4f2ee66ea",
+      "bytes": 233026
+    },
+    "docs/Presentation_Finale.pdf": {
+      "sha256": "4289ef3de28f660611bb9a4bcd3cdfde7e62f3d4dd0eadbcae6d7e7d8b88c5fd",
+      "bytes": 325684
+    },
+    "docs/Discours_Oral.pdf": {
+      "sha256": "7dc10751fbee435b479f549c948ba6d437e66dd636283cc345c948f9fc9a2f61",
+      "bytes": 99332
+    },
+    "docs/Project_Charter.docx": {
+      "sha256": "cd3a39d73aa378090b895c0ddb8c1f1fc28ebc91334f67fd7fcf2a46afd26cc3",
+      "bytes": 40508
+    },
+    "data/AI_Football_Scout_DEMO_Inputs.zip": {
+      "sha256": "499c6cf4fa3ca0ad8ef2aaf56c9a77e2ae43fadaf2c7f10f2280735fc3cc582e",
+      "bytes": 778180
+    },
+    "data/README_DEMO_IMPORTANT.txt": {
+      "sha256": "9050a7fc78ddf8eba3e145da7a3fb067fdafd7227a471bbcaa576c7de6d09722",
+      "bytes": 289
+    }
+  }
+}
