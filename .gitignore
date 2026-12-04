@@ -1,0 +1,17 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*api_key*
+*credentials*.json
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Private runtime artifacts
+**/gemini_cache/
+**/gemini35_ui_cache/
+*.joblib
+*.log
+.DS_Store

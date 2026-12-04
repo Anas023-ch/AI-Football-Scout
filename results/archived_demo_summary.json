@@ -1,0 +1,11 @@
+{
+  "source": "Uploaded ZIP",
+  "simulated": true,
+  "lineup_valid_20": 20,
+  "lineup_baseline_valid_20": 0,
+  "match_correct_20": 10,
+  "match_baseline_correct_20": 10,
+  "lineup_target_met": true,
+  "match_target_met": true,
+  "lab8_hash": "be50a45418fd304a36b5fc4a1a4eba66d3559c325767e21024c288324f5883ff"
+}
