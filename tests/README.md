@@ -1,12 +1,6 @@
-# Tests figés
+# Tests figés de démonstration
 
-Fichiers originaux à ajouter (non inclus) :
+- [lab8_test_cases.json](lab8_test_cases.json) · [SHA-256](lab8_test_cases.sha256) : 22 cas (10 compositions, 10 matchs, 2 refus).
+- [extended_test_cases.json](extended_test_cases.json) · [SHA-256](extended_test_cases.sha256) : 42 cas (20 compositions, 20 matchs, 2 refus).
 
-- lab8_test_cases.json
-- lab8_test_cases.sha256
-- extended_test_cases.json
-- extended_test_cases.sha256
-
-Les fichiers sont attendus dans `MyDrive/AI_Football_Scout/results/lab8/` ou dans le ZIP d'entrée. Le protocole Lab 8 contient 10 compositions, 10 matchs et 2 refus (22 cas). La suite étendue comporte 20 compositions, 20 matchs et 2 refus (42 cas). Conserver les JSON d'origine et leurs empreintes SHA-256 sans les régénérer pour améliorer les résultats.
-
-Le notebook vérifie aussi la concordance des 20 matchs étendus et de leurs six variables pré-match avec les données chargées.
+Ces fichiers correspondent au jeu de démonstration simulé, non à l'exécution de soutenance. Ils sont aussi présents dans le [ZIP de démonstration](../data/AI_Football_Scout_DEMO_Inputs.zip), à fournir intact au notebook. Les tests ont été conservés sans modification. Le notebook vérifie leurs empreintes et la concordance des 20 matchs et des six variables pré-match avec les données chargées.

@@ -1,8 +1,10 @@
-# Données d'entrée
+# Données de démonstration
 
-Le notebook charge les fichiers `players_clean.csv` et `matches_clean.csv` depuis `MyDrive/AI_Football_Scout/data/processed/` ou un ZIP unique contenant également les quatre fichiers de tests (voir [tests](../tests/README.md)).
+Télécharger [AI_Football_Scout_DEMO_Inputs.zip](AI_Football_Scout_DEMO_Inputs.zip) et fournir le ZIP intact à la cellule de chargement du notebook. Le marqueur [README_DEMO_IMPORTANT.txt](README_DEMO_IMPORTANT.txt) indique que les matchs sont simulés. Si les six fichiers d'origine sont déjà présents dans Drive, le notebook les privilégie.
 
-- Joueurs : attributs FIFA historiques, ID, Name, Club, Position, Overall et compétences techniques (ShortPassing, Finishing, Dribbling, SprintSpeed, Interceptions, StandingTackle, Stamina).
-- Matchs : Season, Date, HomeTeam, AwayTeam, FTHG, FTAG, FTR ; source historique annoncée : [Football-Data.co.uk](https://www.football-data.co.uk/).
+- [players_clean.csv](processed/players_clean.csv) : attributs de 18 405 joueurs du jeu de démonstration.
+- [matches_clean.csv](processed/matches_clean.csv) : 1 520 rencontres simulées.
+- [Tests associés](../tests/README.md) : JSON et empreintes SHA-256.
+- [Manifeste](MANIFEST_DEMO.json) : tailles et empreintes enregistrées lors de la préparation du pack.
 
-Les CSV originaux ne sont pas inclus. Vérifier leur provenance, leur licence et leur cohérence avec les tests avant redistribution. Un ZIP de démonstration contenant des matchs simulés doit comporter `README_DEMO_IMPORTANT.txt` pour que le notebook signale explicitement la simulation. Ne jamais interpréter les scores simulés comme des performances historiques. Un import depuis Drive ne garantit pas à lui seul l'authenticité des données.
+Les CSV originaux de l'exécution de soutenance ne sont pas inclus. Ne pas interpréter les résultats simulés comme des performances historiques. Le chargement direct depuis Drive ne vérifie pas automatiquement la provenance des matchs. Vérifier les droits de redistribution avant toute publication publique.

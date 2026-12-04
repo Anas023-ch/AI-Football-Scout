@@ -39,8 +39,8 @@ Les deux branches numériques sont indépendantes : le onze recommandé n'est pa
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Anas023-ch/AI-Football-Scout/blob/main/notebooks/AI_Football_Scout.ipynb)
 
 1. Télécharger ou ouvrir le [notebook](notebooks/AI_Football_Scout.ipynb) dans Google Colab (pour un dépôt privé, autoriser l'accès GitHub dans Colab ou télécharger le fichier puis l'importer).
-2. Préparer les six fichiers d'entrée décrits dans [data/README.md](data/README.md) et [tests/README.md](tests/README.md). Le dépôt ne contient pas encore les CSV et JSON d'origine.
-3. Placer les fichiers dans le dossier Google Drive `AI_Football_Scout`, ou fournir un ZIP contenant les six fichiers lorsque le notebook le demande.
+2. Télécharger le [ZIP de démonstration](data/AI_Football_Scout_DEMO_Inputs.zip). Il contient les six fichiers nécessaires et un avertissement de simulation. Les données de l'exécution de soutenance ne sont pas incluses.
+3. Pour la démonstration, fournir le ZIP intact lorsque le notebook le demande (si les six fichiers sont déjà présents dans Drive, le notebook les privilégie). Ne pas importer les CSV simulés dans le dossier des données historiques de Drive : le marquage automatique de simulation dépend du ZIP.
 4. Exécuter les cellules dans l'ordre. La clé `GEMINI_API_KEY` est facultative pour le Non-LLM : l'ajouter aux Secrets Colab si nécessaire. Le modèle configuré dans le notebook est `gemini-3.5-flash-lite` ; vérifier sa disponibilité avec son compte API.
 5. Tester un match dans la section 7A, puis lancer Gradio. **Attention : le notebook original appelle `share=True` même lorsque `PUBLIC_SHARE=False`.** Pour partager un lien externe avec Gemini, activer `PUBLIC_SHARE=True` et choisir un mot de passe distinct de la clé API ; sinon, privilégier `share=False` si l'environnement le permet.
 6. Les sections Gemini seul et ablation sont désactivées par défaut. Les activer seulement si l'API est opérationnelle et le quota suffisant.
@@ -56,13 +56,40 @@ La présentation fusionnée de soutenance correspond à une autre exécution (5/
 ```text
 AI-Football-Scout/
 ├── README.md
-├── notebooks/AI_Football_Scout.ipynb
-├── data/README.md
-├── tests/README.md
-├── results/archived_demo_summary.json
-├── docs/README.md
+├── notebooks/
+│   └── AI_Football_Scout.ipynb
+├── data/
+│   ├── AI_Football_Scout_DEMO_Inputs.zip
+│   ├── processed/
+│   │   ├── players_clean.csv
+│   │   └── matches_clean.csv
+│   ├── MANIFEST_DEMO.json
+│   ├── README_DEMO_IMPORTANT.txt
+│   └── README.md
+├── tests/
+│   ├── lab8_test_cases.json
+│   ├── lab8_test_cases.sha256
+│   ├── extended_test_cases.json
+│   ├── extended_test_cases.sha256
+│   └── README.md
+├── results/
+│   └── archived_demo_summary.json
+├── docs/
+│   ├── Rapport_Soutenance.docx
+│   ├── Presentation_Finale.pptx
+│   ├── Presentation_Finale.pdf
+│   ├── Discours_Oral.pdf
+│   ├── Project_Charter.docx
+│   └── README.md
 ├── requirements.txt
 └── .gitignore
 ```
 
-Le code des 42 cellules du notebook d'origine a été conservé. Les sorties, compteurs d'exécution et métadonnées de session ont été retirés pour éviter de publier des informations privées. Les documents de soutenance et les six fichiers d'entrée restent à ajouter. Aucune clé API ni cache Gemini n'est inclus.
+## Livrables
+
+- [Rapport de soutenance](docs/Rapport_Soutenance.docx)
+- [Présentation PowerPoint](docs/Presentation_Finale.pptx) · [PDF](docs/Presentation_Finale.pdf)
+- [Discours oral](docs/Discours_Oral.pdf)
+- [Charte de projet](docs/Project_Charter.docx)
+
+Les documents et les six fichiers de démonstration sont inclus. Les sorties et métadonnées de session du notebook ont été retirées ; aucune clé API ni cache Gemini n'est inclus. Les fichiers déposés ont été rangés sans modification de leur contenu.
